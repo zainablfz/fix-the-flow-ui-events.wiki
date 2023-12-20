@@ -1,3 +1,5 @@
+Na ht schetsen begon ik een idee te krijgen hoe ik het coderen van de animaties zou aanpakken. Hieronder heb ik uitgelegd hoe ik de animaties heb gecodeerd in JS en de uitleg ervan. Ik heb hier meestal gebruik gemaakt van de 3 stappenplan van JS (selecteren -> EventListener -> function)
+
 ## Button 1 | Frontend
 
 ``` JavaScript
