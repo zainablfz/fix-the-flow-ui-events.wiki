@@ -117,7 +117,7 @@ flow.addEventListener("click", function () {
 
 ```
 
-## Button 9 | Interface
+## Button 9 | User
 
 ``` JavaScript
 let user = document.querySelector("a:nth-of-type(9)")
@@ -133,7 +133,7 @@ function pulseHandler() {
 
 ```
 
-## Button 10 | Events
+## Button 10 | Interface
 
 ``` JavaScript
 
